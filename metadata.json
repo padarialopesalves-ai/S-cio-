@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Sócios Nossas Conquistas",
+  "description": "Sistema de controle de sócios, mensalidades, rateio de energia e geração de carteirinhas para a Associação de Trabalhadores Rurais do Assentamento Nossas Conquistas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
